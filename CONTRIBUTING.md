@@ -17,7 +17,7 @@ Si quieres entender el espíritu más a fondo, lee nuestra visión: [VISION](./V
 ## Cómo proponer una actividad
 
 1. Lee el [README](./README.md) para entender el tono y cómo se organizan las actividades.
-2. Usa el [template](./TEMPLATE_NuevaActividad.md) para documentar tu propuesta.
+2. Usa el [template](./Actividades/Nueva_Actividad.md) para documentar tu propuesta.
 3. Abre un Pull Request con el cambio (o pídelo por WhatsApp).
 
 > Si no usas Git, escribe tu idea en el grupo de WhatsApp. Alguien del voluntariado puede ayudarte a convertirla en un documento.

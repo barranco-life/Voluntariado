@@ -12,9 +12,9 @@ _Actividad del Voluntariado Barranco_
 
 ## Meta
 
-- **Versión:** v1.0.0
-- **Estado:** propuesta (se activa cuando haya mínimos)
-- **Responsable(s):** Krishna (facilitador) + 1 co‑sostenedor (por definir)
+- **Versión:** v1.1.0
+- **Estado:** idea (se activa si aparece un grupo que lo sostenga)
+- **Responsable(s):** facilitador + 1 co‑sostenedor (por definir)
 
 ## Enlaces
 
@@ -71,7 +71,7 @@ Para no organizar en vano, usamos **dos pasos**:
 
 ## 4) Roles mínimos (para que sea liviano)
 
-**Facilitador (Krishna):**
+**Facilitador (por definir):**
 - elige el fragmento (o lo acuerda)
 - sostiene el encuadre y el tiempo
 
@@ -116,6 +116,7 @@ La ganancia de barra que normalmente sería para el voluntariado se **cede al Pr
 ## 8) Notas y cambios
 
 **Changelog**
+- **v1.1.0** — Queda como idea de actividad; el facilitador, por definir.
 - **v1.0.0** — Primera versión del documento de actividad.
 
 ---
