@@ -18,7 +18,7 @@ Las actividades son nuestra “moneda”: excusas nobles para encontrarnos, cuid
 
 **Yoga Barranco 🪷 — práctica compartida**
 
-Domingos de 10 a 11am. No es una clase: es una práctica compartida de yoga, libre de costo, que guía Ernesto o quien guste hacerlo ese día. Se llega, se ayuda un poco, se practica, y se deja todo en orden. Aparte, Krishna ofrece clases a distancia los martes y jueves a las 9am; son suyas, no de Yoga Barranco. [Más info](./Actividades/Yoga.md)
+Domingos de 10 a 11am. No es una clase: es una práctica compartida de yoga, libre de costo, que guía Ernesto o quien guste hacerlo ese día. Se llega, se ayuda un poco, se practica, y se deja todo en orden. Para estudiar las posturas está el cuaderno [Fundamentos Iyengar (PDF, 15 MB)](./Actividades/assets/Fundamentos_Iyengar.pdf) (borrador de estudio). Aparte, Krishna ofrece clases a distancia los martes y jueves a las 9am; son suyas, no de Yoga Barranco. [Más info](./Actividades/Yoga.md)
 
 **Apthapi del Voluntariado Barranco**
 
