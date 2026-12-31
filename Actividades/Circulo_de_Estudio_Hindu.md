@@ -13,7 +13,7 @@ _Actividad del Voluntariado Barranco_
 ## Meta
 
 - **Versión:** v1.1.0
-- **Estado:** propuesta (se activa cuando haya mínimos)
+- **Estado:** idea (se activa si aparece un grupo que lo sostenga)
 - **Responsable(s):** facilitador + 1 co‑sostenedor (por definir)
 
 ## Enlaces
@@ -116,7 +116,7 @@ La ganancia de barra que normalmente sería para el voluntariado se **cede al Pr
 ## 8) Notas y cambios
 
 **Changelog**
-- **v1.1.0** — El facilitador queda por definir.
+- **v1.1.0** — Queda como idea de actividad; el facilitador, por definir.
 - **v1.0.0** — Primera versión del documento de actividad.
 
 ---

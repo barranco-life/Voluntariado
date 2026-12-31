@@ -32,7 +32,7 @@ _Actividad del Voluntariado Barranco_
 ## 0) Lo esencial (en 5 líneas)
 
 - **Práctica compartida** de yoga en el **Proyecto Cultural Barranco**, los **domingos de 10 a 11am**.
-- No es una clase: guía Ernesto, o quien guste hacerlo ese día.
+- No es una clase: la guía quien guste hacerlo ese día, o Ernesto.
 - **Libre de costo.**
 - Para estudiar las posturas: [Fundamentos Iyengar](./assets/Fundamentos_Iyengar.pdf), un cuaderno de estudio.
 - Se sostiene en modo comunidad: preparamos y dejamos el lugar impecable entre todos.
@@ -85,7 +85,7 @@ Krishna ofrece clases de Hatha Yoga (Iyengar) **a distancia, los martes y jueves
 
 ## 5) Roles (si aplica)
 
-- **Guía de la práctica:** Ernesto, o quien guste hacerlo ese día.
+- **Guía de la práctica:** quien guste hacerlo ese día, o Ernesto.
 - **Punto de contacto:** Ernesto.
 
 ---

@@ -18,19 +18,11 @@ Las actividades son nuestra “moneda”: excusas nobles para encontrarnos, cuid
 
 **Yoga Barranco 🪷 — práctica compartida**
 
-Domingos de 10 a 11am. No es una clase: es una práctica compartida de yoga, libre de costo, que guía Ernesto o quien guste hacerlo ese día. Se llega, se ayuda un poco, se practica, y se deja todo en orden. Para estudiar las posturas está el cuaderno [Fundamentos Iyengar (PDF, 15 MB)](./Actividades/assets/Fundamentos_Iyengar.pdf) (borrador de estudio). Aparte, Krishna ofrece clases a distancia los martes y jueves a las 9am; son suyas, no de Yoga Barranco. [Más info](./Actividades/Yoga.md)
+Domingos de 10 a 11am. No es una clase: es una práctica compartida de yoga, libre de costo, que guía quien guste hacerlo ese día, o Ernesto. Se llega, se ayuda un poco, se practica, y se deja todo en orden. Para estudiar las posturas está el cuaderno [Fundamentos Iyengar (PDF, 15 MB)](./Actividades/assets/Fundamentos_Iyengar.pdf) (borrador de estudio). Aparte, Krishna ofrece clases a distancia los martes y jueves a las 9am; son suyas, no de Yoga Barranco. [Más info](./Actividades/Yoga.md)
 
 **Apthapi del Voluntariado Barranco**
 
 Encuentro el sábado o domingo que se proponga (desde las 11:30am) para compartir, cocinar/comer tipo apthapi y dejar el espacio listo para la apertura habitual del Barranco (2pm). Trabajo y descanso en la misma mesa: manos, sol, hamacas, jardín… verdecito lo que salga. [Más info](./Actividades/Apthapi.md)
-
-### Propuestas
-
-Estas son actividades ya documentadas, listas para votarse y activarse. Primero se elige el día; luego se confirma. Si no hay suficientes confirmados, se reprograma.
-
-**Círculo de Estudio — Textos de Sabiduría Hindú**
-
-Encuentro semanal de lectura y conversación (4–5pm, día a votarse entre martes o jueves). Sostenido por facilitador +1, con barra reducida y aportes para cubrir el siguiente texto y apoyar la caja del voluntariado. Se lee, se conversa, y se aterriza a la vida. [Más info](./Actividades/Circulo_de_Estudio_Hindu.md)
 
 ### Pasadas
 
@@ -56,7 +48,7 @@ Celebraciones en comunidad, con acuerdos claros y espíritu de cuidado. Casi sie
 
 **Grupos de estudio (textos hindúes y otros)**
 
-Círculos de lectura y conversación (por ejemplo Mahabharata / Bhagavad Gita, y luego otros textos). Sostenidos por quien proponga y por quienes se sumen.
+Círculos de lectura y conversación (por ejemplo Mahabharata / Bhagavad Gita, y luego otros textos). Sostenidos por quien proponga y por quienes se sumen. Ya hay uno escrito como idea: el [Círculo de Estudio — Textos de Sabiduría Hindú](./Actividades/Circulo_de_Estudio_Hindu.md).
 
 **Jornadas de jardinería**
 
