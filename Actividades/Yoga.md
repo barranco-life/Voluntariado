@@ -1,6 +1,6 @@
 [Voluntariado Barranco](../) >
 
-# Yoga Barranco 🪷 con Krishna
+# Yoga Barranco 🪷
 
 _Actividad del Voluntariado Barranco_
 
@@ -14,9 +14,9 @@ _Actividad del Voluntariado Barranco_
 
 ## Meta
 
-- **Versión:** v1.3.0
-- **Estado:** actividad regular semanal del voluntariado (primer modelo).
-- **Responsable(s):** Krishna + Ernesto (punto de contacto operativo)
+- **Versión:** v1.4.0
+- **Estado:** práctica compartida semanal, los domingos.
+- **Responsable(s):** Ernesto (punto de contacto)
 
 ## Links
 
@@ -30,10 +30,9 @@ _Actividad del Voluntariado Barranco_
 
 ## 0) Lo esencial (en 5 líneas)
 
-- Yoga semanal en el **Proyecto Cultural Barranco**.
-- **Krishna (Hatha Yoga – Iyengar):** martes, jueves y sábados a las 9am, temporada del 1 de octubre al 5 de noviembre de 2026.
-- **Aporte sugerido: 40 Bs** (según posibilidades).
-- Barra reducida disponible: consumir apoya al Barranco.
+- **Práctica compartida** de yoga en el **Proyecto Cultural Barranco**, los **domingos de 10 a 11am**.
+- No es una clase: guía Ernesto, o quien guste hacerlo ese día.
+- **Libre de costo.**
 - Se sostiene en modo comunidad: preparamos y dejamos el lugar impecable entre todos.
 
 ---
@@ -42,25 +41,29 @@ _Actividad del Voluntariado Barranco_
 
 Yoga Barranco es una práctica compartida: se llega, se ayuda un poco, se practica, y se deja todo en orden.
 
-Dentro del voluntariado, hoy sostenemos las clases de Krishna (Hatha Yoga – Iyengar). La base: cuidado, presencia y comunidad.
+Quien la guía no es necesariamente maestro de yoga: cada quien comparte su práctica personal. La base: cuidado, presencia y comunidad.
 
 ---
 
 ## 2) Cuándo y dónde
 
-- **Días:** martes, jueves y sábados (temporada del 1 de octubre al 5 de noviembre de 2026)
-- **Hora:** 9am
+- **Día:** domingos
+- **Hora:** 10 a 11am
 - **Lugar:** Proyecto Cultural Barranco, Mallasa — Calle Las Tunas 224
 - **Google Maps:** [ver ubicación](https://maps.app.goo.gl/RfmcNoBoGjeC9GhS7)
 
-> Nota: a veces hay otras clases además de estas. Para más info: [grupo de Yoga Barranco](https://chat.whatsapp.com/IUNZ5oQeG4a3nXEfJ33P15).
+> Para más info: [grupo de Yoga Barranco](https://chat.whatsapp.com/IUNZ5oQeG4a3nXEfJ33P15).
+
+### Aparte: clases remotas de Krishna
+
+Krishna ofrece clases de Hatha Yoga (Iyengar) **a distancia, los martes y jueves a las 9am**. Son clases de Krishna, **no son parte de Yoga Barranco**. Para más info: [grupo de Yoga Barranco](https://chat.whatsapp.com/IUNZ5oQeG4a3nXEfJ33P15).
 
 ---
 
 ## 3) Cómo sumarte
 
 1. Llega unos minutos antes para acomodarte y ayudar con una o dos tareas simples.
-2. Aporta lo que puedas (sugerido 40 Bs).
+2. No hay nada que pagar: la práctica es libre de costo.
 3. Si quieres enterarte de más actividades del voluntariado: entra al grupo y preséntate.
 
 ---
@@ -80,24 +83,14 @@ Dentro del voluntariado, hoy sostenemos las clases de Krishna (Hatha Yoga – Iy
 
 ## 5) Roles (si aplica)
 
-- **Facilitación de la clase:** Krishna (Iyengar)
-- **Punto de contacto / operación del día:** Ernesto (y Krishna)
-- **Barra reducida:** Ernesto (y Krishna según disponibilidad)
+- **Guía de la práctica:** Ernesto, o quien guste hacerlo ese día.
+- **Punto de contacto:** Ernesto.
 
 ---
 
-## 6) Aportes, barra y transparencia (si aplica)
+## 6) Aportes
 
-- **Modalidad:** aporte sugerido.
-- **Aporte sugerido:** 40 Bs (según posibilidades).
-
-**Barra reducida (apoyo al Barranco):** helados, kombuchas y poco más.
-- Se invita a apoyar consumiendo en barra: ayuda a cubrir costos de mantenimiento y operación del Barranco.
-- En esta actividad, el porcentaje de barra que normalmente correspondería al instructor/voluntariado se cede al Barranco como reciprocidad por el uso del espacio.
-
-**Inventario / consolidación:**
-- Se hace **inventario semanal** del bloque reducido los **sábados después del yoga**, antes de que el Barranco abra a las 4:20pm.
-- Responsables: **Ernesto** + participación de **Krishna**.
+- **Modalidad:** libre de costo.
 
 ---
 
@@ -112,6 +105,7 @@ Dentro del voluntariado, hoy sostenemos las clases de Krishna (Hatha Yoga – Iy
 ## 8) Notas y cambios
 
 **Changelog:**
+- **v1.4.0** — Yoga Barranco pasa a ser práctica compartida los domingos de 10 a 11am, libre de costo. Las clases de Krishna son ahora a distancia y van aparte.
 - **v1.3.0** — Temporada 2026 con Krishna: martes, jueves y sábados a las 9am, del 1 de octubre al 5 de noviembre. Las clases de Jyoti de los sábados quedan en pausa. Se quita el detalle de a dónde va el aporte. Nuevo enlace de Google Maps.
 - **v1.2.0** — Se integra la clase de Jyoti (Hatha Yoga) de los sábados 10am; el aporte sugerido y aporte a caja se unifican para ambas clases.
 - **v1.1.0** — Reorganización al template (secciones 0–8) y links canónicos: GitHub como fuente de verdad; canvas como referencia histórica.
